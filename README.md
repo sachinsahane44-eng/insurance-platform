@@ -83,6 +83,6 @@ There are currently no automated unit tests. `DataVerificationDemo` is a runnabl
 
 **Phase 01 - Core Java Fundamentals**, with reusable domain objects and initial Java 8 practice skeletons. Practice TODOs are intentionally left for the learner.
 
-## Future development goals
+## Future development goals 
 
 Follow `docs/LEARNING_ROADMAP.md` for the planned 23 phases. Later goals include Spring Boot REST APIs, persistence, security, independently deployable services, Kafka, Docker, and Angular integration. None of those frameworks or services are part of the current application.
